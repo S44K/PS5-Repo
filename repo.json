@@ -42,6 +42,20 @@
       "author": "APOTHEKKER",
       "release_notes": "## Which file?\n\n| File | What for |\n|---|---|\n| **`GTM_v0.9.0_PS5.zip`** | PS5: all three payloads and a short guide |\n| **`GTM_v0.9.0_PC-XBOX.zip`** | PC: menu, GTM Host and installer |\n| `GTM_Loader.elf` | PS5, recommended: menu **without** ViceTuner |\n| `GTM+VT_Loader.elf` | PS5: menu **with** ViceTuner |\n| `GTM.elf` | PS5: menu only |\n| `GTM_PC_Installer.bat` | PC installer on its own |\n\n**PC hotkeys, ViceHook support, two PS5 loaders, super jump, first person, object previews and fixes for Invisible and the F5 crash**\n\n### 🎮💻 PS5 and PC\n\n- 🐛 **Invisible** (Player) now calls the correct visibility function and reapplies the setting after a model or vehicle change. Reported in [#9](https://github.com/APOTHEKKER/GrandTheftMenu/issues/9).\n- 🐛 **Vehicle presets** on PC showed the vehicle with the same wrong call; fixed too.\n- 🐛 **Walking on the spot**: *Disable collision fully* was inverted and switched off collision and physics when you turned it off. Fixed.\n- ✨ **Super jump** like the Hulk: far and high, you always land on your feet, no ragdoll. New row *Jump distance* (0 = straight up, 8 = very far).\n- ✨ **First person** (Player): the game's own first-person view, no game code patched. **R3 + D-pad right** switches the view (PC keyboard: **F9**); switching the row off always goes back to third person.\n- ✨ **Object previews**: the *Spawn objects* lists show a picture for more than 13,000 objects, built into the menu (no extra file).\n- ✨ **Bodyguards**: *Use all models* lets any person or animal be a bodyguard (*Pick model (all)*). Animals carry no weapon.\n- 🔧 **Spawn Model** and the object lists hide models your game does not have.\n- 🔧 **Fast run** was rebuilt: it now pushes with a force every frame.\n- 🐛 **Open all interiors**: the door check now reads the game in small steps, so it no longer freezes the menu or crashes the game when a door goes away while it is asked.\n- 🔧 **Texts** in English, German and Chinese for all new rows.\n\n### 🎮 PS5\n\n- ⚠️ **Loaders change",
       "checksum": "ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb"
+    },
+    {
+      "name": "nexHEN-PS5",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.10/nexHEN-PS5.elf",
+      "description": "nexHEN — nexHEN-PS5.elf",
+      "last_update": "2026-12-13",
+      "version": "1.10",
+      "category": "Homebrew Enablers",
+      "author": "ItsJokerZz",
+      "release_notes": "This release fixes the PS5 system UI crash on 5.10, 9.00 and 9.20, brings folders and the Control Center entry to firmware 6.xx through 8.xx, and gets nexHEN loading on 3.xx. Payloads and plugins from other HENs are now found in their own folders, SELF payloads and plugins load on both consoles, and PS4 adds PS4-Kernel-SDK and legacy ELF payloads. It also fixes package installs from uploads and links, FTP uploads of plugins, the game overlay, the PS4 FPS counter, and PS5 notifications, and adds debug switches to the toolbox.\r\n\r\nSee [CHANGELOG.md](https://github.com/ItsJokerZz/nexHEN/blob/main/CHANGELOG.md) for the full list of changes.",
+      "checksum": "7ca88ac3bb30e45476188df820c33b652bb245baf06f8c910ea5a714c26e131b"
     }
   ]
 }
