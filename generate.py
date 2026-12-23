@@ -7,6 +7,11 @@ REPOSITORIES = [
         "repo": "APOTHEKKER/GrandTheftMenu",
         "category": "Game Mods",
         "extensions": [".elf"]
+    },
+    {
+        "repo": "ItsJokerZz/nexHEN",
+        "category": "Homebrew Enablers",
+        "extensions": ["-ps5.elf"]
     }
 ]
 
